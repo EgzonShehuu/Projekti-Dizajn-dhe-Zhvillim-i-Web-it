@@ -160,6 +160,29 @@ nav a:hover {
 .login-form button:hover {
     background-color: #0f9d8e;
 }
+.fjalekalimi-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.login-form .fjalekalimi-box input {
+    flex: 1;
+    width: auto;
+    margin-bottom: 0;
+}
+
+.login-form .fjalekalimi-box button {
+    width: auto;
+    margin-top: 0;
+    padding: 0 20px;
+    background-color: #1c2b36;
+    font-size: 14px;
+}
+
+.login-form .fjalekalimi-box button:hover {
+    background-color: #34495a;
+}
 
 .regjistrim {
     text-align: center;
