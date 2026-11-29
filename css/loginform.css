@@ -19,7 +19,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 0 50px;
-    height: 70px;
+    min-height: 70px;
 }
 
 .logo {
@@ -244,12 +244,19 @@ footer {
 }
 
 @media (max-width: 800px) {
+    .container {
+        padding: 25px 20px;
+        min-height: auto;
+    }
     .login-box {
         flex-direction: column;
-        width: 100%;
     }
     .login-info {
         width: 100%;
+        padding: 40px 30px;
+    }
+    .login-form {
+        padding: 40px 30px;
     }
     .footer-container {
         flex-direction: column;
@@ -257,5 +264,34 @@ footer {
     }
     header {
         padding: 0 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 10px;
+    }
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav a {
+        font-size: 14px;
+        padding: 6px 10px;
+        margin: 2px;
+    }
+    .login-info,
+    .login-form {
+        padding: 30px 20px;
+    }
+    .login-info h2,
+    .login-form h1 {
+        font-size: 26px;
+    }
+    footer {
+        padding: 30px 20px 15px;
     }
 }
