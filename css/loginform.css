@@ -1,57 +1,8 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
-    background-color: #f1f4f6;
-    color: #1c2b36;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
-header {
-    background-color: #1c2b36;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 50px;
-    min-height: 70px;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #ffffff;
-    font-size: 24px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-}
-
-nav a {
-    color: #cfd9e0;
-    text-decoration: none;
-    font-size: 15px;
-    padding: 8px 14px;
-    border-radius: 20px;
-    margin-left: 6px;
-}
-
-nav a:hover {
-    background-color: #14b8a6;
-    color: #ffffff;
-}
-
 .container {
-    flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 40px 40px;
+    padding: 40px;
     min-height: 760px;
 }
 
@@ -160,6 +111,7 @@ nav a:hover {
 .login-form button:hover {
     background-color: #0f9d8e;
 }
+
 .fjalekalimi-box {
     display: flex;
     gap: 10px;
@@ -197,52 +149,6 @@ nav a:hover {
     text-decoration: none;
 }
 
-footer {
-    background-color: #1c2b36;
-    color: #cfd9e0;
-    padding: 36px 50px 18px;
-}
-
-.footer-container {
-    display: flex;
-    gap: 40px;
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-.footer-box {
-    flex: 1;
-}
-
-.footer-box h3 {
-    color: #ffffff;
-    font-size: 16px;
-    margin-bottom: 12px;
-}
-
-.footer-box p,
-.footer-box a {
-    display: block;
-    font-size: 13px;
-    line-height: 1.6;
-    color: #cfd9e0;
-    text-decoration: none;
-    margin-bottom: 7px;
-}
-
-.footer-box a:hover {
-    color: #14b8a6;
-}
-
-.footer-bottom {
-    max-width: 1100px;
-    margin: 22px auto 0;
-    padding-top: 14px;
-    border-top: 1px solid #34495a;
-    text-align: center;
-    font-size: 12px;
-}
-
 @media (max-width: 800px) {
     .container {
         padding: 25px 20px;
@@ -258,31 +164,9 @@ footer {
     .login-form {
         padding: 40px 30px;
     }
-    .footer-container {
-        flex-direction: column;
-        gap: 20px;
-    }
-    header {
-        padding: 0 20px;
-    }
 }
 
 @media (max-width: 500px) {
-    header {
-        flex-direction: column;
-        padding: 15px 20px;
-        gap: 10px;
-    }
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-    nav a {
-        font-size: 14px;
-        padding: 6px 10px;
-        margin: 2px;
-    }
     .login-info,
     .login-form {
         padding: 30px 20px;
@@ -290,8 +174,5 @@ footer {
     .login-info h2,
     .login-form h1 {
         font-size: 26px;
-    }
-    footer {
-        padding: 30px 20px 15px;
     }
 }
