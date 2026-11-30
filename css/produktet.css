@@ -1,0 +1,155 @@
+.titulli {
+    background: linear-gradient(135deg, #1c2b36, #0f766e);
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.titulli h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.titulli p {
+    font-size: 17px;
+    color: #e6f4f1;
+}
+
+.permbajtja {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.filtrat {
+    flex: 0 0 220px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(28, 43, 54, 0.1);
+    padding: 24px;
+}
+
+.filtrat h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.filter {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f1f4f6;
+    color: #1c2b36;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.filter:hover,
+.filter.active {
+    background-color: #14b8a6;
+    color: #ffffff;
+}
+
+.produktet {
+    flex: 1;
+}
+
+.kategoria {
+    margin-bottom: 40px;
+}
+
+.kategoria.fshehur {
+    display: none;
+}
+
+.kategoria h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.produkt {
+    flex: 0 0 calc(33.333% - 14px);
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(28, 43, 54, 0.1);
+    padding: 18px;
+}
+
+.produkt img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #d3dce2;
+    margin-bottom: 14px;
+}
+
+.produkt h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.produkt p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #6b7c88;
+    margin-bottom: 10px;
+}
+
+.produkt .cmimi {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0f766e;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 800px) {
+    .permbajtja {
+        flex-direction: column;
+        padding: 25px 20px;
+    }
+    .filtrat {
+        flex: none;
+        width: 100%;
+    }
+    .filtrat h2 {
+        margin-bottom: 12px;
+    }
+    .filter {
+        display: inline-block;
+        width: auto;
+        margin-right: 6px;
+    }
+    .produkt {
+        flex-basis: calc(50% - 10px);
+    }
+    .titulli h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 500px) {
+    .produkt {
+        flex-basis: 100%;
+    }
+    .titulli {
+        padding: 35px 20px;
+    }
+    .titulli h1 {
+        font-size: 26px;
+    }
+}
