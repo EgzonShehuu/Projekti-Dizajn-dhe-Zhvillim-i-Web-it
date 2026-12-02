@@ -79,7 +79,8 @@
     margin-bottom: 6px;
 }
 
-.login-form input {
+.login-form input,
+.login-form select {
     display: block;
     width: 100%;
     padding: 16px 18px;
@@ -90,7 +91,8 @@
     font-size: 14px;
 }
 
-.login-form input:focus {
+.login-form input:focus,
+.login-form select:focus {
     outline: none;
     border-color: #14b8a6;
 }
@@ -120,6 +122,7 @@
 
 .login-form .fjalekalimi-box input {
     flex: 1;
+    min-width: 0;
     width: auto;
     margin-bottom: 0;
 }
