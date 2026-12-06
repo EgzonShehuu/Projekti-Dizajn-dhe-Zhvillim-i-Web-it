@@ -114,16 +114,6 @@ footer {
 
 @media (max-width: 800px) {
     header {
-        padding: 0 20px;
-    }
-    .footer-container {
-        flex-direction: column;
-        gap: 20px;
-    }
-}
-
-@media (max-width: 500px) {
-    header {
         flex-direction: column;
         padding: 15px 20px;
         gap: 10px;
@@ -134,9 +124,18 @@ footer {
         justify-content: center;
     }
     nav a {
+        margin: 2px;
+    }
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    nav a {
         font-size: 14px;
         padding: 6px 10px;
-        margin: 2px;
     }
     footer {
         padding: 30px 20px 15px;
