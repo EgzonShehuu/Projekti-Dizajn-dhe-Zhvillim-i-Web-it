@@ -1,0 +1,168 @@
+.titulli {
+    background: linear-gradient(135deg, #000000, #1c2b36);
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.titulli h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.titulli p {
+    font-size: 17px;
+    color: #e6f4f1;
+}
+
+.permbajtja {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.zbritjet {
+    flex: 3;
+}
+
+.zbritjet h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.oferta-karta {
+    position: relative;
+    flex: 0 0 calc(33.333% - 14px);
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(28, 43, 54, 0.1);
+    padding: 18px;
+}
+
+.zbritja {
+    position: absolute;
+    top: 28px;
+    left: 28px;
+    background-color: #e11d48;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.oferta-karta img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #d3dce2;
+    margin-bottom: 14px;
+}
+
+.oferta-karta h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.oferta-karta p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #6b7c88;
+    margin-bottom: 10px;
+}
+
+.oferta-karta .cmimet {
+    margin-bottom: 14px;
+}
+
+.cmimet del {
+    color: #6b7c88;
+}
+
+.cmimet strong {
+    font-size: 20px;
+    color: #e11d48;
+    margin-left: 6px;
+}
+
+.numeruesi {
+    flex: 1;
+    background: linear-gradient(160deg, #000000, #1c2b36);
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.numeruesi h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.koha {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.koha div {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    padding: 10px 4px;
+    font-size: 12px;
+}
+
+.koha span {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.numeruesi p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #d4e6e3;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 800px) {
+    .permbajtja {
+        flex-direction: column;
+        padding: 25px 20px;
+    }
+    .zbritjet,
+    .numeruesi {
+        flex: none;
+        width: 100%;
+    }
+    .oferta-karta {
+        flex-basis: calc(50% - 10px);
+    }
+    .titulli h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 500px) {
+    .oferta-karta {
+        flex-basis: 100%;
+    }
+    .titulli {
+        padding: 35px 20px;
+    }
+    .titulli h1 {
+        font-size: 26px;
+    }
+}
