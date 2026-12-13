@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeknoShop - Shporta</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shporta.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" width="60" height="60" alt="TeknoShop">
+            <span>TeknoShop</span>
+        </div>
+        <nav>
+            <a href="index.html">Ballina</a>
+            <a href="produktet.html">Produktet</a>
+            <a href="ofertat.html">Ofertat</a>
+            <a href="shporta.html" class="active">🛒</a>
+            <a href="loginform.html">Hyrje</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="titulli">
+            <h1>Shporta</h1>
+            <p>Kontrollo produktet dhe plotëso të dhënat për porosinë.</p>
+        </section>
+
+        <form class="permbajtja" action="index.html">
+            <div class="majtas">
+                <section class="lista">
+                    <h2>Produktet në shportë</h2>
+                    <div class="bosh">
+                        <p>Shporta jote është bosh.</p>
+                        <a href="produktet.html" class="btn">Shiko produktet</a>
+                    </div>
+                </section>
+
+                <section class="te-dhenat">
+                    <h2>Të dhënat e porosisë</h2>
+
+                    <label for="emri">Emri dhe mbiemri</label>
+                    <input type="text" id="emri" name="emri">
+
+                    <label for="telefoni">Telefoni</label>
+                    <input type="tel" id="telefoni" name="telefoni">
+
+                    <label for="email">Emaili</label>
+                    <input type="email" id="email" name="email">
+
+                    <label for="adresa">Adresa</label>
+                    <input type="text" id="adresa" name="adresa">
+
+                    <label for="shteti">Shteti</label>
+                    <select id="shteti" name="shteti">
+                        <option value="">Zgjidh shtetin</option>
+                        <option value="kosove">Kosovë</option>
+                        <option value="shqiperi">Shqipëri</option>
+                        <option value="maqedoni">Maqedonia e Veriut</option>
+                    </select>
+
+                    <fieldset>
+                        <legend>Mënyra e pagesës</legend>
+                        <label><input type="radio" name="pagesa" value="dorezim"> Pagesë në dorëzim</label>
+                        <label><input type="radio" name="pagesa" value="karte"> Me kartë</label>
+                    </fieldset>
+
+                    <label><input type="checkbox" name="kushtet"> Pranoj kushtet e blerjes</label>
+                </section>
+            </div>
+
+            <aside class="permbledhja">
+                <h2>Përmbledhja</h2>
+                <p><span>Nëntotali</span> <strong>0.00 €</strong></p>
+                <p><span>Dërgesa</span> <strong>0.00 €</strong></p>
+                <p class="gjithsej"><span>Totali</span> <strong>0.00 €</strong></p>
+                <input type="submit" value="Dërgo porosinë">
+            </aside>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>TeknoShop</h3>
+                <p>Pajisje elektronike të besueshme.</p>
+                <p>Laptopë, aksesorë dhe më shumë.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Faqet</h3>
+                <a href="index.html">Ballina</a>
+                <a href="produktet.html">Produktet</a>
+                <a href="ofertat.html">Ofertat</a>
+                <a href="shporta.html">Shporta</a>
+            </div>
+            <div class="footer-box">
+                <h3>Kontakt</h3>
+                <p>info@teknoshop.example</p>
+                <p>Gjakovë, Kosovë</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TeknoShop. Të gjitha të drejtat e rezervuara.</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
