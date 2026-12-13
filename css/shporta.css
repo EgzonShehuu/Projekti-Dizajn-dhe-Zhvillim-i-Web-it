@@ -1,0 +1,158 @@
+.titulli {
+    background: linear-gradient(135deg, #1c2b36, #0f766e);
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.titulli h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.titulli p {
+    font-size: 17px;
+    color: #e6f4f1;
+}
+
+.permbajtja {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.majtas {
+    flex: 2;
+}
+
+.lista,
+.te-dhenat,
+.permbledhja {
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(28, 43, 54, 0.1);
+    padding: 24px;
+}
+
+.lista {
+    margin-bottom: 30px;
+}
+
+.lista h2,
+.te-dhenat h2,
+.permbledhja h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.bosh {
+    text-align: center;
+    padding: 30px 0 10px;
+    border-top: 1px solid #d3dce2;
+}
+
+.bosh p {
+    color: #6b7c88;
+    margin-bottom: 18px;
+}
+
+.te-dhenat label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #34495a;
+    margin-bottom: 6px;
+}
+
+.te-dhenat input[type="text"],
+.te-dhenat input[type="tel"],
+.te-dhenat input[type="email"],
+.te-dhenat select {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    border: 2px solid #d3dce2;
+    border-radius: 10px;
+    background-color: #f8fafb;
+    font-size: 14px;
+}
+
+.te-dhenat fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+.te-dhenat legend {
+    font-size: 14px;
+    font-weight: bold;
+    color: #34495a;
+    margin-bottom: 8px;
+}
+
+.te-dhenat fieldset label,
+.te-dhenat > label {
+    font-weight: normal;
+}
+
+.permbledhja {
+    flex: 1;
+}
+
+.permbledhja p {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    color: #6b7c88;
+}
+
+.permbledhja .gjithsej {
+    border-top: 1px solid #d3dce2;
+    margin-top: 6px;
+    color: #1c2b36;
+    font-size: 18px;
+}
+
+.permbledhja input[type="submit"] {
+    width: 100%;
+    padding: 16px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: #14b8a6;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.permbledhja input[type="submit"]:hover {
+    background-color: #0f9d8e;
+}
+
+@media (max-width: 800px) {
+    .permbajtja {
+        flex-direction: column;
+        padding: 25px 20px;
+    }
+    .majtas,
+    .permbledhja {
+        flex: none;
+        width: 100%;
+    }
+    .titulli h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 500px) {
+    .titulli {
+        padding: 35px 20px;
+    }
+    .titulli h1 {
+        font-size: 26px;
+    }
+}
